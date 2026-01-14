@@ -1,1 +1,57 @@
+# Workspace Booking & Office Registration Platform
 
+## Overview
+
+This repository contains the Product Requirements Document (PRD) for a comprehensive SaaS workspace booking and office registration platform. The platform connects workspace providers (co-working spaces, office buildings, meeting room providers) with professionals and businesses seeking flexible workspace solutions.
+
+## Documentation
+
+- **[PRD-Workspace-Booking-Platform.md](./PRD-Workspace-Booking-Platform.md)** - Complete Product Requirements Document
+
+## Key Features
+
+### For Workspace Providers
+- Register and verify workspaces
+- Monthly subscription plans for listing spaces
+- Interactive master plan/floor plan visualization
+- Availability and pricing management
+- Booking management dashboard
+- Analytics and reporting
+
+### For Users
+- Search workspaces by location, date, and time
+- View workspace details with photos and floor plans
+- Book and pay online (hourly, daily, or monthly)
+- Google Maps integration with distance calculation
+- Monthly subscription options with auto-renewal
+
+## Business Model
+
+1. **Provider Subscriptions** - Monthly/annual fees for workspace listings
+2. **Booking Commissions** - Percentage fee on user bookings (10-15%)
+3. **Premium Features** - Advanced analytics, featured listings
+4. **Enterprise Contracts** - Custom solutions for large organizations
+
+## Technical Stack
+
+- **Frontend**: React.js, TypeScript, TailwindCSS
+- **Mobile**: React Native
+- **Backend**: Node.js, NestJS
+- **Database**: PostgreSQL with PostGIS
+- **Search**: Elasticsearch
+- **Cache**: Redis
+- **Payments**: Stripe, Paymob
+- **Maps**: Google Maps Platform
+
+## Release Timeline
+
+| Phase | Quarter | Focus |
+|-------|---------|-------|
+| MVP | Q2 2026 | Core booking functionality |
+| Growth | Q3 2026 | Interactive floor plans, mobile apps |
+| Scale | Q4 2026 | Enterprise features, expansion |
+| Optimization | Q1 2027 | ML recommendations, advanced analytics |
+
+## License
+
+This documentation is proprietary and confidential.
